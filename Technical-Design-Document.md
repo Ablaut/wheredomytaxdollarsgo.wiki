@@ -1,19 +1,22 @@
 # Technical Design Document
 
 ## 1. Overview
-**Project name:** (placeholder)  
+**Project name:** Where do my tax dollars go?
 **Description:**  
-A website that provides transparency by showing how much money is spent per person on government and government-funded services in a given location, along with estimated tax contributions and recipients.
+A website that provides transparency by showing visuals of how much money is spent per person on government and government-funded services in a given location, along with estimated tax contributions and recipients.
 
 ## 2. Goals
 - Provide clear, accessible summaries of government spending by location and service category.  
 - Allow users to see approximate taxes paid per person and to whom for what.  
-- Build a maintainable, extensible backend API to serve this data.  
 - Create a responsive frontend for data exploration and visualization.
+- Transparent with data sources and methods.
 
 ### Non-goals
 - Real-time updates (initially).  
 - Detailed individual tax records or personal financial data.
+- No Login Required.
+- Just go to for information, this isn't a platform for communicating about whats on the platform.
+- Simple models, no ML, LLM, ect...
 
 ## 3. Architecture / High-Level Design
 https://drive.google.com/file/d/1wBQ_x3Ktj_9bMwmQsxOv-Y5tr-hf6-wr/view?usp=sharing
@@ -61,4 +64,6 @@ https://drive.google.com/file/d/1wBQ_x3Ktj_9bMwmQsxOv-Y5tr-hf6-wr/view?usp=shari
 ## 8. Future / Stretch Ideas
 - Add user accounts for personalized reports.  
 - Interactive map visualizations.  
+- Build a maintainable, extensible backend API to serve this data.  
+
 
