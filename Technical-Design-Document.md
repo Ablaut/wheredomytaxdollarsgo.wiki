@@ -24,7 +24,8 @@ https://drive.google.com/file/d/1wBQ_x3Ktj_9bMwmQsxOv-Y5tr-hf6-wr/view?usp=shari
 **Components:**  
 - **Data Sources:** Government open data portals (CSV, APIs) with spending and tax data.  
 - **ETL Pipeline:** Python scripts to clean, transform, and load data into the database.  
-- **Database:** PostgreSQL storing normalized tables for locations, spending, taxes, and services.  
+- **Database:** PostgreSQL storing normalized tables for locations, spending, taxes, and services. Could be in MongoDB
+- **Web Framework:** Django
 - **Backend API:** FastAPI serving REST endpoints for aggregated data queries.  
 - **Frontend:** React app displaying data visualizations, filters, and summaries.
 
