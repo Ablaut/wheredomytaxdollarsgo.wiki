@@ -29,7 +29,7 @@ https://drive.google.com/file/d/1wBQ_x3Ktj_9bMwmQsxOv-Y5tr-hf6-wr/view?usp=shari
 - **Backend API:** FastAPI serving REST endpoints for aggregated data queries.  
 - **Frontend:** React app displaying data visualizations, filters, and summaries.
 
-## 4. Data Model / APIs
+## 4. Data Model
 
 ### Data model (example tables):  
 | Table       | Description                           |
@@ -39,10 +39,6 @@ https://drive.google.com/file/d/1wBQ_x3Ktj_9bMwmQsxOv-Y5tr-hf6-wr/view?usp=shari
 | spending    | Spending records by location/service |
 | taxes       | Tax contribution estimates by location |
 
-### API endpoints (examples):  
-- `GET /api/spending?location=xyz` — spending summary for a location  
-- `GET /api/taxes?location=xyz` — estimated taxes paid by residents  
-- `GET /api/services` — list of service categories  
 
 ## 5. Key Modules & Responsibilities
 
@@ -54,8 +50,10 @@ https://drive.google.com/file/d/1wBQ_x3Ktj_9bMwmQsxOv-Y5tr-hf6-wr/view?usp=shari
 | frontend/       | React app                              | Data visualization and UI     |
 
 ## 6. Tech Choices
-- **Python**: familiarity, ecosystem for ETL and backend APIs.   
+- **Python**: familiarity, ecosystem for ETL and backend APIs. Django.   
 - **GitHub**: repo hosting, issue tracking, and CI/CD with Actions.
+- **React**: Frontend.
+- **Vercel**: A more interactive website hosting framework.
 
 ## 7. Open Questions / Risks
 - Data quality and consistency across sources.  
